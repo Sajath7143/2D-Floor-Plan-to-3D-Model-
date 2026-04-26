@@ -1,0 +1,27 @@
+# Core dependencies for Corner Detection and CATIA Integration Project
+
+# Sketch Processing GUI Requirements
+PyQt6>=6.5.0
+PyQt6-Qt6>=6.5.0
+PyQt6-sip>=13.5.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Data Visualization and Analysis
+matplotlib>=3.7.0
+pandas>=2.0.0
+
+# CATIA V5 Integration (Python wrapper for COM interface)
+pycatia>=0.4.0
+
+# Windows COM Interface for CATIA Integration
+pywin32>=306
+
+# Workflow Management
+langgraph>=0.0.1
+
+# HTTP Requests (for Ollama LLM API)
+requests>=2.31.0
+
+# Note: sqlite3 is included in Python standard library
+# Note: typing module is included in Python standard library (Python 3.5+)
